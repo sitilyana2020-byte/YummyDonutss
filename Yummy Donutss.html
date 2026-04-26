@@ -1,0 +1,33 @@
+<html>
+<head>
+    <title>Yummy Donutsss</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/buzz/1.2.1/buzz.min.js"></script>
+
+</head>
+
+<body style="background-color:aqua;">
+
+<!--this is where i put my images-->
+
+<img id="donut1" src="img/donut1.png" width="200" height="200">
+<img id="donut2" src="img/donut2.png" width="200" height="200">
+<img id="donut3" src="img/donut3.png" width="200" height="200">
+
+<!--this is where i will put my sound-->
+
+<script>
+     var sound1 = new buzz.sound("sound/glitch1.mp3")
+     var sound2 = new buzz.sound("sound/glitch2.mp3")
+     var sound3 = new buzz.sound("sound/glitch3.mp3")
+
+window.onload = function() {
+      document.getElementById('donut1').addEventListener('click', function () {sound1.play(); });  
+      document.getElementById('donut2').addEventListener('click', function () {sound2.play(); });
+      document.getElementById('donut3').addEventListener('click', function () {sound3.play(); });
+}
+
+</script>
+
+</body>
+
+</html>
